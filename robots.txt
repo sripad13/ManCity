@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mancity.thesportzine.com/sitemap.xml
