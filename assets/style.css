@@ -141,3 +141,7 @@ a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:
 @keyframes grow{to{transform:scaleX(1)}}
 @keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.js .chart .cb{transform:none;animation:none!important}.js .chart .cv{opacity:1;animation:none!important}}
+.brand{display:flex;align-items:center;gap:10px}
+.brand .logo{width:34px;height:34px;flex:none;display:block}
+.foot .by{margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
+.foot .by a{font-weight:600}
