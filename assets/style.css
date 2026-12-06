@@ -128,3 +128,8 @@ figcaption{font-size:.82rem;color:var(--muted);margin-top:8px}
 .ad ins{width:100%}
 ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
 .ad:has(ins[data-ad-status="unfilled"]){min-height:0;margin:0}
+a.item.link{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;text-decoration:none}
+a.item.link:hover .q{color:var(--skyd)}
+a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--bg);color:var(--navy);font-size:.85rem}
+@media (max-width:480px){.top nav{display:none}.brand{font-size:.92rem}}
+.foot .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 8px}
