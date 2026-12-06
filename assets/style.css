@@ -131,7 +131,7 @@ ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
 a.item.link{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:16px 18px;text-decoration:none}
 a.item.link:hover .q{color:var(--skyd)}
 a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--bg);color:var(--navy);font-size:.85rem}
-@media (max-width:480px){.top nav{display:none}.brand{font-size:.92rem}}
+@media (max-width:760px){.top nav{display:none}.brand{font-size:.92rem}}
 .foot .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 8px}
 /* bar chart animation: bars grow from the left, values fade in after */
 .js .chart .cb{transform-box:fill-box;transform-origin:left center;transform:scaleX(0)}
@@ -147,7 +147,7 @@ a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:
 .foot .by a{font-weight:600}
 /* mobile secondary menu (Metro-style tabs) */
 .subnav{display:none}
-@media (max-width:480px){
+@media (max-width:760px){
   .top{border-bottom:0}
   .subnav{display:flex;justify-content:center;gap:26px;background:var(--navy);padding:4px 16px 0;border-bottom:1px solid rgba(255,255,255,.1)}
   .subnav .sn{position:relative;display:block;padding:10px 2px 14px;color:#fff;text-decoration:none;font-weight:800;font-size:.95rem;letter-spacing:.06em;text-transform:uppercase;opacity:.72}
@@ -169,8 +169,8 @@ a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:
 .sh-im{background:#0a84ff}
 .sh:hover{filter:brightness(1.12);color:#fff}
 .article .share{border-top:1px solid var(--line);padding-top:18px;margin-top:30px}
-@media (max-width:480px){.share-l{flex-basis:100%;margin:0 0 2px}.sh{padding:8px 13px;font-size:.86rem}}
-@media (max-width:480px){
+@media (max-width:760px){.share-l{flex-basis:100%;margin:0 0 2px}.sh{padding:8px 13px;font-size:.86rem}}
+@media (max-width:760px){
   .subnav{gap:0;justify-content:space-evenly;padding:4px 8px 0}
   .subnav .sn{white-space:nowrap;font-size:.84rem;letter-spacing:.04em}
 }
