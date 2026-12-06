@@ -1,3 +1,9 @@
+// Track share clicks in GA4
+document.addEventListener('click', function (e) {
+  var a = e.target.closest && e.target.closest('.sh');
+  if (a && typeof gtag === 'function') gtag('event', 'share', { method: a.getAttribute('data-method'), content_type: 'page', item_id: location.pathname });
+});
+
 // Animate bar charts when they scroll into view
 (function () {
   var charts = document.querySelectorAll('.chart');

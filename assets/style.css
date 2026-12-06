@@ -145,3 +145,23 @@ a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:
 .brand .logo{width:34px;height:34px;flex:none;display:block}
 .foot .by{margin:14px 0 0;padding-top:14px;border-top:1px solid rgba(255,255,255,.12)}
 .foot .by a{font-weight:600}
+/* mobile secondary menu */
+.subnav{display:none}
+@media (max-width:480px){
+  .subnav{display:flex;justify-content:center;align-items:center;gap:10px;background:#13305a;padding:9px 12px;font-size:.9rem}
+  .subnav a{color:#fff;text-decoration:none;font-weight:600}
+  .subnav a:hover{color:var(--sky)}
+  .subnav span{color:rgba(255,255,255,.35)}
+}
+/* share buttons */
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:22px 0 0}
+.share-l{font-size:.78rem;text-transform:uppercase;letter-spacing:.08em;color:var(--muted);margin-right:4px}
+.hero .share-l{color:#9fb6cc}
+.sh{display:inline-flex;align-items:center;gap:7px;padding:8px 16px;border-radius:999px;font-size:.9rem;font-weight:600;text-decoration:none;color:#fff;line-height:1}
+.sh::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor;opacity:.55}
+.sh-x{background:#000}
+.sh-wa{background:#1fa855}
+.sh-im{background:#0a84ff}
+.sh:hover{filter:brightness(1.12);color:#fff}
+.article .share{border-top:1px solid var(--line);padding-top:18px;margin-top:30px}
+@media (max-width:480px){.share-l{flex-basis:100%;margin:0 0 2px}.sh{padding:8px 13px;font-size:.86rem}}
