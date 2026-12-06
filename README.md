@@ -12,6 +12,9 @@ Live at **https://mancity.thesportzine.com**
 - `answers/*.html`: one detailed page per question
 - `assets/`: stylesheet and a small script (search, expand all)
 - `CNAME`: custom domain for GitHub Pages
+- `ads.txt`: AdSense seller declaration (pub-5258499980991150)
+
+Analytics: GA4 `G-7S4YVGSWV6`. Ads: AdSense `ca-pub-5258499980991150`, slot `1466607799` (TheSportzine New), same setup as mufc.thesportzine.com. To change these, edit `GTAG`, `AD` and the head script in the generator, or edit the HTML directly.
 
 It's plain static HTML with no build step, served directly by GitHub Pages.
 

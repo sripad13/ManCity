@@ -124,3 +124,5 @@ figcaption{font-size:.82rem;color:var(--muted);margin-top:8px}
 @media print{.top,.tools,.foot script{display:none}.item{break-inside:avoid}}
 @media (max-width:520px){.tools{flex-wrap:wrap}.tools input{flex:1 1 100%}.tools button{padding:9px 14px}}
 .item{scroll-margin-top:72px}
+.ad{margin:22px 0;min-height:100px;text-align:center}
+.ad ins{width:100%}
