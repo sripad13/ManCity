@@ -126,3 +126,5 @@ figcaption{font-size:.82rem;color:var(--muted);margin-top:8px}
 .item{scroll-margin-top:72px}
 .ad{margin:22px 0;min-height:100px;text-align:center}
 .ad ins{width:100%}
+ins.adsbygoogle[data-ad-status="unfilled"]{display:none!important}
+.ad:has(ins[data-ad-status="unfilled"]){min-height:0;margin:0}
