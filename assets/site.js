@@ -1,3 +1,19 @@
+// Animate bar charts when they scroll into view
+(function () {
+  var charts = document.querySelectorAll('.chart');
+  if (!charts.length) return;
+  if (!('IntersectionObserver' in window)) {
+    charts.forEach(function (c) { c.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.3 });
+  charts.forEach(function (c) { io.observe(c); });
+})();
+
 (function () {
   var items = Array.prototype.slice.call(document.querySelectorAll('.item'));
   if (!items.length) return;

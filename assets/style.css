@@ -133,3 +133,11 @@ a.item.link:hover .q{color:var(--skyd)}
 a.item.link .arrow{flex:none;width:22px;height:22px;line-height:22px;text-align:center;border-radius:50%;background:var(--bg);color:var(--navy);font-size:.85rem}
 @media (max-width:480px){.top nav{display:none}.brand{font-size:.92rem}}
 .foot .links{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0 0 8px}
+/* bar chart animation: bars grow from the left, values fade in after */
+.js .chart .cb{transform-box:fill-box;transform-origin:left center;transform:scaleX(0)}
+.js .chart .cv{opacity:0}
+.js .chart.in .cb{animation:grow 1s cubic-bezier(.2,.75,.25,1) var(--d) forwards}
+.js .chart.in .cv{animation:fadein .45s ease-out calc(var(--d) + .7s) forwards}
+@keyframes grow{to{transform:scaleX(1)}}
+@keyframes fadein{from{opacity:0;transform:translateX(-6px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.js .chart .cb{transform:none;animation:none!important}.js .chart .cv{opacity:1;animation:none!important}}
